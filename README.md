@@ -22,6 +22,7 @@ retrieval-grounded search with embeddings and pgvector, and the React front-ends
 | Project | What it does | Stack |
 |---|---|---|
 | [shopping-assistant](https://github.com/nikhilbaisoya43/shopping-assistant) | AI shopping chat backend: streaming chat, RAG product search on pgvector, self-learning intent routing | Node.js, PostgreSQL + pgvector, MongoDB, Redis, Ollama |
+| [ecommerce-semantic-search](https://github.com/nikhilbaisoya43/ecommerce-semantic-search) | Turns any store's product JSON into vector-search payloads: rules + LLM field categorization, schema cache, Pinecone upsert, webhooks | Node.js, LangChain, Ollama, Pinecone |
 | [dev-inspector](https://github.com/nikhilbaisoya43/dev-inspector) | Localhost-only React inspector: hover any element and copy its exact source `file:line` | TypeScript, React, Vite / Babel |
 | [iphone-audio-bridge](https://github.com/nikhilbaisoya43/iphone-audio-bridge) | Use an iPhone and wired earphones as a native Mac speaker and mic: Core Audio driver, menu-bar app and iOS app, over USB or Wi-Fi | Swift, C, Core Audio, Opus |
 | [youtube-spotify-bridge](https://github.com/nikhilbaisoya43/youtube-spotify-bridge) | Browser extension that keeps YouTube's search and recommendations but plays songs in Spotify's player | JavaScript, Chrome MV3 |
