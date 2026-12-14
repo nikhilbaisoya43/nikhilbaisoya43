@@ -12,6 +12,9 @@ retrieval-grounded search with embeddings and pgvector, and the React front-ends
 - **Conversational AI (current role):** took an LLM agent from a prototype through three rewrites into a
   standalone Node.js service. Built semantic search on pgvector, a database-driven UI-block system rendered
   by React, and model tiering to keep inference cost down.
+- **Chatbot flow engine & builder tools:** a flow engine with a versioned entry-point dispatcher for
+  deterministic paths, JSON-driven flow and UI builders with versioning, a sandboxed coding agent on local
+  Ollama models, and a ReAct website-exploring agent that streams each step live.
 - **Backend systems:** REST APIs, multi-level caching (in-process + Redis), recurring payments with signed
   payloads, queues and schedulers, AWS (EC2, S3, Lambda).
 - **Side projects:** native macOS/iOS audio, browser extensions, and an on-device macOS assistant
